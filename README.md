@@ -1,5 +1,79 @@
 # Big Data Analytics Practicals 2025-2026
 
+# Practical 4 to 9B: R and RStudio Setup
+
+All R practicals should be run in RStudio.
+
+## Install All R Packages
+
+Run this command one time in RStudio Console:
+
+```r
+install.packages(c(
+  "party",
+  "caTools",
+  "e1071",
+  "foreign",
+  "MASS",
+  "caret",
+  "plyr",
+  "ggplot2",
+  "cluster",
+  "lattice",
+  "gridExtra",
+  "arules",
+  "arulesViz",
+  "RColorBrewer"
+))
+```
+
+Important:
+
+```txt
+Do not install grid package.
+grid is built-in in R.
+```
+
+Use only:
+
+```r
+library(grid)
+```
+
+## Load Package Check
+
+Run this in RStudio Console:
+
+```r
+library(party)
+library(caTools)
+library(e1071)
+library(foreign)
+library(MASS)
+library(caret)
+library(plyr)
+library(ggplot2)
+library(cluster)
+library(lattice)
+library(grid)
+library(gridExtra)
+library(arules)
+library(arulesViz)
+library(RColorBrewer)
+
+print("All Big Data practical packages loaded successfully")
+```
+
+Expected output:
+
+```txt
+All Big Data practical packages loaded successfully
+```
+
+---
+
+# R Practical Run Commands
+
 This repository contains all Big Data Analytics practicals from Practical 1 to Practical 9A and 9B with proper installation, package setup, run commands, and software requirements.
 
 ## Practical List
@@ -243,80 +317,6 @@ db.students.find().pretty()
 ```
 
 ---
-
-# Practical 4 to 9B: R and RStudio Setup
-
-All R practicals should be run in RStudio.
-
-## Install All R Packages
-
-Run this command one time in RStudio Console:
-
-```r
-install.packages(c(
-  "party",
-  "caTools",
-  "e1071",
-  "foreign",
-  "MASS",
-  "caret",
-  "plyr",
-  "ggplot2",
-  "cluster",
-  "lattice",
-  "gridExtra",
-  "arules",
-  "arulesViz",
-  "RColorBrewer"
-))
-```
-
-Important:
-
-```txt
-Do not install grid package.
-grid is built-in in R.
-```
-
-Use only:
-
-```r
-library(grid)
-```
-
-## Load Package Check
-
-Run this in RStudio Console:
-
-```r
-library(party)
-library(caTools)
-library(e1071)
-library(foreign)
-library(MASS)
-library(caret)
-library(plyr)
-library(ggplot2)
-library(cluster)
-library(lattice)
-library(grid)
-library(gridExtra)
-library(arules)
-library(arulesViz)
-library(RColorBrewer)
-
-print("All Big Data practical packages loaded successfully")
-```
-
-Expected output:
-
-```txt
-All Big Data practical packages loaded successfully
-```
-
----
-
-# R Practical Run Commands
 
 ## Practical 4: Decision Tree
 
