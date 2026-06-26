@@ -1,0 +1,16 @@
+install.packages(c(
+  "party",
+  "caTools",
+  "e1071",
+  "foreign",
+  "MASS",
+  "caret",
+  "plyr",
+  "ggplot2",
+  "cluster",
+  "lattice",
+  "gridExtra",
+  "arules",
+  "arulesViz",
+  "RColorBrewer"
+))
